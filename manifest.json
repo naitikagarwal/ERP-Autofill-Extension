@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "ERP IIT KGP Auto Login",
+  "version": "1.0",
+  "description": "Automatic ERP login for IIT Kharagpur",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://erp.iitkgp.ac.in/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://erp.iitkgp.ac.in/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
