@@ -4,9 +4,10 @@ To set this: open
 https://erp.iitkgp.ac.in/SSOAdministration/forgot.htm → Change Security Questions tab → set the same answer for all three.
 
 ## Installation (Chrome desktop)
-
-    Save the two files above in a folder erp-autofill-extension/.
-
+    Go to terminal - git clone https://github.com/naitikagarwal/ERP-Autofill-Extension
+    
+    Save the folder in known directory
+    
     Open Chrome → chrome://extensions/.
 
     Enable Developer mode (top-right).
@@ -29,4 +30,5 @@ https://erp.iitkgp.ac.in/SSOAdministration/forgot.htm → Change Security Questi
 Confirm chrome.storage contains data:
 
 Open developer console (F12) → run:
+
 chrome.storage.sync.get(["userid","password","security"], console.log)
